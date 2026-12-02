@@ -1,13 +1,14 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { fetchJson } from '../api.js';
 import Loader from '../components/Loader.jsx';
 
 const PAGE_SIZE = 10;
 
 export default function Blogs() {
+  const [searchParams] = useSearchParams();
   const [blogs, setBlogs] = useState([]);
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(() => searchParams.get('q') || '');
   const [activeArea, setActiveArea] = useState('All');
   const [currentPage, setCurrentPage] = useState(1);
   const [loading, setLoading] = useState(true);
@@ -45,7 +46,7 @@ export default function Blogs() {
       const areaOk = activeArea === 'All' || b.area === activeArea;
       const qOk =
         !q ||
-        `${b.title} ${b.area} ${b.excerpt} ${b.description}`.toLowerCase().includes(q);
+        `${b.title} ${b.area} ${b.excerpt} ${b.description} ${(b.tags || []).join(' ')}`.toLowerCase().includes(q);
       return areaOk && qOk;
     });
   }, [blogs, query, activeArea]);

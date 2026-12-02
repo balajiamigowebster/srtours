@@ -118,6 +118,10 @@ export default function Page({ slug: slugProp, extra }) {
           if (p.title) document.title = p.title;
           const meta = document.querySelector('meta[name="description"]');
           if (meta && p.description) meta.setAttribute('content', p.description);
+          const kw = document.querySelector('meta[name="keywords"]');
+          if (kw && (p.keywords || (Array.isArray(p.tags) && p.tags.length))) {
+            kw.setAttribute('content', p.keywords || p.tags.join(', '));
+          }
         }
       })
       .catch(() => t === token.current && setMissing(true));
@@ -144,6 +148,17 @@ export default function Page({ slug: slugProp, extra }) {
           {page.date && <div className="srt-blog-meta">Published: {page.date} · SR Tours &amp; Travels, Chennai</div>}
           {page.image && <img className="srt-article-banner" src={page.image} alt={page.title} />}
           <Html html={page.html} className="srt-article-content" />
+
+          {Array.isArray(page.tags) && page.tags.length > 0 && (
+            <div className="srt-article-tags" aria-label="Blog Tags">
+              <span className="srt-tags-label"><i className="fa-solid fa-tags" /> Tags:</span>
+              {page.tags.map((tag) => (
+                <Link key={tag} to={`/blogs?q=${encodeURIComponent(tag)}`} className="srt-tag-chip">
+                  #{tag}
+                </Link>
+              ))}
+            </div>
+          )}
 
           <div className="srt-article-cta">
             <div>

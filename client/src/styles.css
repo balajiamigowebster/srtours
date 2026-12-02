@@ -265,6 +265,12 @@ body { overflow-x: clip; }
 .srt-article-content th { background: #1a093f; color: #fff; padding: .7rem .9rem; text-align: left; }
 .srt-article-content td { padding: .65rem .9rem; border: 1px solid #e2dfec; }
 
+.srt-article-tags { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 2rem 0 1.5rem; padding: 1rem 1.25rem; background: #f8f7fc; border: 1px solid #e6e2f0; border-radius: 10px; }
+.srt-tags-label { font-weight: 600; font-size: .88rem; color: #1a093f; display: inline-flex; align-items: center; gap: .4rem; margin-right: .25rem; }
+.srt-tags-label i { color: #fd5056; }
+.srt-tag-chip { font-size: .82rem; font-weight: 500; color: #1a093f; background: #fff; border: 1px solid #dcd7eb; border-radius: 20px; padding: .3rem .8rem; text-decoration: none; transition: .2s; }
+.srt-tag-chip:hover { background: #fd5056; border-color: #fd5056; color: #fff; }
+
 .srt-article-cta { margin: 2.5rem 0; background: #1a093f; color: #fff; border-radius: 12px; padding: 1.8rem 2rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem; }
 .srt-article-cta h3 { color: #fff; margin: 0 0 .35rem; font-family: 'Roboto Slab', serif; font-size: 1.25rem; }
 .srt-article-cta p { color: #dfd8f0; margin: 0; font-size: .9rem; }

@@ -70,7 +70,7 @@ const faqLd = JSON.stringify({
   ],
 });
 
-function renderHtml({ slug, title, description, ogImage, isBlog, jsonLd, bodyHtml }) {
+function renderHtml({ slug, title, description, keywords, tags, ogImage, isBlog, jsonLd, bodyHtml }) {
   const canonical = slug === 'home' ? `${SITE_URL}/` : `${SITE_URL}/${slug}`;
   const extraLd = slug === 'home' || slug === 'car-rental-in-chennai' || slug === 'chennai-tour-packages' || slug === 'rameswaram-tour-packages'
     ? [`<script type="application/ld+json">${faqLd}</script>`]
@@ -81,8 +81,14 @@ function renderHtml({ slug, title, description, ogImage, isBlog, jsonLd, bodyHtm
     ...(jsonLd || []).map((j) => `<script type="application/ld+json">${j}</script>`),
   ].join('\n    ');
 
+  const metaKeywords = keywords || 'car rental in chennai, chennai tour packages, Rameswaram tour packages, travels in chennai, travels in madipakkam, travels in pallikaranai, tempo traveller chennai, SR Tours and Travels';
+  const tagMetas = Array.isArray(tags)
+    ? tags.map((t) => `<meta property="article:tag" content="${esc(t)}" />`)
+    : [];
+
   const seoHead = [
-    `<meta name="keywords" content="car rental in chennai, chennai tour packages, Rameswaram tour packages, travels in chennai, travels in madipakkam, travels in pallikaranai, tempo traveller chennai, SR Tours and Travels" />`,
+    `<meta name="keywords" content="${esc(metaKeywords)}" />`,
+    `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />`,
     `<link rel="canonical" href="${esc(canonical)}" />`,
     `<meta property="og:site_name" content="SR Tours and Travels" />`,
     `<meta property="og:type" content="${isBlog ? 'article' : 'website'}" />`,
@@ -90,9 +96,12 @@ function renderHtml({ slug, title, description, ogImage, isBlog, jsonLd, bodyHtm
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${esc(canonical)}" />`,
     `<meta property="og:image" content="${esc(ogImage)}" />`,
+    `<meta property="og:image:alt" content="${esc(title)}" />`,
+    ...tagMetas,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`,
+    `<meta name="twitter:image" content="${esc(ogImage)}" />`,
     ldScripts,
   ].join('\n    ');
 
@@ -177,6 +186,8 @@ for (const file of files) {
     slug,
     title,
     description,
+    keywords: pg.keywords || (Array.isArray(pg.tags) ? pg.tags.join(', ') : ''),
+    tags: pg.tags || [],
     ogImage,
     isBlog,
     jsonLd: pg.jsonLd || [],

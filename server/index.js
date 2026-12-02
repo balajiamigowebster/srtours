@@ -37,12 +37,12 @@ app.get('/api/blogs', (req, res) => {
   }
   if (q) {
     list = list.filter((b) =>
-      `${b.title} ${b.area} ${b.excerpt} ${b.description}`.toLowerCase().includes(q)
+      `${b.title} ${b.area} ${b.excerpt} ${b.description} ${(b.tags || []).join(' ')}`.toLowerCase().includes(q)
     );
   }
   res.json(
-    list.map(({ slug, title, area: a, date, excerpt, description, image }) => ({
-      slug, title, area: a, date, excerpt, description, image,
+    list.map(({ slug, title, area: a, date, excerpt, description, image, tags, keywords }) => ({
+      slug, title, area: a, date, excerpt, description, image, tags, keywords,
     }))
   );
 });
