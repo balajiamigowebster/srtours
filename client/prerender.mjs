@@ -174,8 +174,14 @@ for (const file of files) {
       'Explore South India temple tours, Ooty, Kodaikanal, Munnar, Yercaud, Mahabalipuram, and Pondicherry destination photos by SR Tours and Travels Chennai.';
     bodyHtml = `<main><h1>Destinations Gallery - SR Tours and Travels</h1><p>${esc(description)}</p></main>`;
   } else if (isBlog) {
-    // Full SEO content directly in HTML for Googlebot
-    bodyHtml = `<article><h1>${esc(title)}</h1>${pg.html || ''}</article>`;
+    // Full SEO content + tags + internal links directly in HTML for Googlebot
+    const tagsHtml = Array.isArray(pg.tags) && pg.tags.length
+      ? `<p>Tags: ${pg.tags.map((t) => `<span>${esc(t)}</span>`).join(', ')}</p>`
+      : '';
+    const relHtml = Array.isArray(pg.related) && pg.related.length
+      ? `<nav aria-label="Related Travel Guides">${pg.related.slice(0, 12).map((r) => `<a href="/${esc(r.slug)}">${esc(r.title)}</a>`).join(' | ')}</nav>`
+      : '';
+    bodyHtml = `<article><h1>${esc(title)}</h1>${pg.html || ''}${tagsHtml}${relHtml}</article>`;
   } else {
     const cleanTitle = title.replace(/\s*[-|–]\s*srtoursandtravels$/i, '').trim();
     title = `${cleanTitle} - SR Tours and Travels Chennai`;

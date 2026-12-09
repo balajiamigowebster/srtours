@@ -27,6 +27,90 @@
   "type": "blog",
   "related": [
     {
+      "slug": "rameswaram-trip-budget-friendly-travels",
+      "title": "Rameswaram Trip Budget Friendly Travels: Cab + Hotel + Sightseeing Packages (2026)",
+      "area": "Rameswaram",
+      "image": "/rameswaram-trip-budget-friendly-travels-banner.png"
+    },
+    {
+      "slug": "mahapallipuram-trip-package",
+      "title": "Mahapallipuram Trip Package from Chennai: Heritage Sites, Monuments & Beach Tour (2026)",
+      "area": "Mahapallipuram",
+      "image": "/mahapallipuram-trip-package-banner.png"
+    },
+    {
+      "slug": "rameswaram-trip-package",
+      "title": "Rameswaram Trip Package from Chennai: Travel, Stay, Temple Visit & Meals (2026)",
+      "area": "Rameswaram",
+      "image": "/rameswaram-trip-package-banner.jpg"
+    },
+    {
+      "slug": "rameswaram-tours",
+      "title": "Rameswaram Tours from Chennai: Temple Darshan, Dhanushkodi & Sightseeing Guide (2026)",
+      "area": "Rameswaram",
+      "image": "/rameswaram-tours-banner.png"
+    },
+    {
+      "slug": "outstation-cab-service-chennai",
+      "title": "Outstation Cab Service Chennai: #1 Reliable Round-Trip & Drop Taxi Rentals (2026)",
+      "area": "Outstation Cabs",
+      "image": "/outstation-cab-service-chennai-banner.jpg"
+    },
+    {
+      "slug": "budget-travel-packages",
+      "title": "Budget Travel Packages from Chennai: Smart, Affordable Trips & Group Tours (2026)",
+      "area": "Budget Tours",
+      "image": "/budget-travel-packages-banner.jpg"
+    },
+    {
+      "slug": "travel-agency-near-me",
+      "title": "Travel Agency Near Me in Chennai: #1 Local Cabs, Flights, Hotels & Tour Packages (2026)",
+      "area": "Local Travel",
+      "image": "/travel-agency-near-me-banner.jpg"
+    },
+    {
+      "slug": "holiday-packages",
+      "title": "Holiday Packages from Chennai: Best Beach, Hill Station & Family Vacations (2026)",
+      "area": "Holiday Packages",
+      "image": "/holiday-packages-banner.jpg"
+    },
+    {
+      "slug": "best-travel-agency",
+      "title": "Best Travel Agency in Chennai & India: Personalized Tours, Flights & Cab Packages (2026)",
+      "area": "Travel Guide",
+      "image": "/best-travel-agency-banner.jpg"
+    },
+    {
+      "slug": "travel-agency-in-india",
+      "title": "Travel Agency in India: #1 Trusted Tour Operator, Cab & Holiday Packages (2026)",
+      "area": "India",
+      "image": "/travel-agency-in-india-banner.jpg"
+    },
+    {
+      "slug": "weekend-getaway-packages",
+      "title": "Weekend Getaway Packages from Chennai: Best 1-Day & 2-Day Road Trips (2026)",
+      "area": "Weekend Trips",
+      "image": "/weekend-getaway-packages-banner.jpg"
+    },
+    {
+      "slug": "family-tour-packages-in-india",
+      "title": "Family Tour Packages in India: Best Temple, Hill Station & Vacation Trips (2026)",
+      "area": "India Tours",
+      "image": "/family-tour-packages-in-india-banner.jpg"
+    },
+    {
+      "slug": "tamil-nadu-tour-packages",
+      "title": "Tamil Nadu Tour Packages from Chennai: Best Temple, Hill Station & Coastal Trips (2026)",
+      "area": "Tamil Nadu",
+      "image": "/tamil-nadu-tour-packages-banner.jpg"
+    },
+    {
+      "slug": "south-india-tour-packages",
+      "title": "South India Tour Packages from Chennai: Best Temple, Hill Station & Family Trips (2026)",
+      "area": "South India",
+      "image": "/south-india-tour-packages-banner.jpg"
+    },
+    {
       "slug": "travels-in-irumbuliyur",
       "title": "Travels in Irumbuliyur: #1 Best Cab, Innova Crysta & Tempo Traveller Rentals in Chennai",
       "area": "Irumbuliyur",
@@ -58,13 +142,13 @@
     },
     {
       "slug": "travels-in-broadway",
-      "title": "Travels in Broadway: #1 Best Cab, Innova Crysta & Tempo Traveller Rentals in Chennai",
+      "title": "Travels in Broadway: #1 Best Cab, Innova & Tempo Traveller (2026)",
       "area": "Broadway",
       "image": "/travels-in-broadway-banner.jpg"
     },
     {
       "slug": "travels-in-alandur",
-      "title": "Travels in Alandur: #1 Best Cab, Innova Crysta & Tempo Traveller Rentals in Chennai",
+      "title": "Travels in Alandur: #1 Best Cab, Innova & Tempo Traveller (2026)",
       "area": "Alandur",
       "image": "/travels-in-alandur-banner.jpg"
     },
@@ -106,13 +190,13 @@
     },
     {
       "slug": "travels-in-vandalur",
-      "title": "Travels in Vandalur: #1 Best Cab & Tour Rentals in Chennai",
+      "title": "Travels in Vandalur: #1 Best Cab, Zoo Tour & Outstation Cabs (2026)",
       "area": "Vandalur",
       "image": "/orig/assets/c3c995ae0683.jpg"
     },
     {
       "slug": "travels-in-perungalathur",
-      "title": "Travels in Perungalathur: #1 Best Cab & Outstation Rentals in Chennai",
+      "title": "Travels in Perungalathur: #1 Best Cab & Outstation Rentals (2026)",
       "area": "Perungalathur",
       "image": "/orig/assets/7dd77ee3decf.jpg"
     },
@@ -130,7 +214,7 @@
     },
     {
       "slug": "travels-in-pallavaram",
-      "title": "Travels in Pallavaram: #1 Best Cab & Van Rentals in Chennai",
+      "title": "Travels in Pallavaram: #1 Best Cab, Innova & Tempo Traveller (2026)",
       "area": "Pallavaram",
       "image": "/orig/assets/dfdc10af14b2.jpg"
     },
@@ -154,7 +238,7 @@
     },
     {
       "slug": "travels-in-chrompet",
-      "title": "Travels in Chrompet: #1 Best Car & Van Rental Services in Chennai",
+      "title": "Travels in Chrompet: #1 Best Cab, Innova & Tempo Traveller (2026)",
       "area": "Chrompet",
       "image": "/orig/assets/0afb68a12598.jpg"
     },
@@ -166,7 +250,7 @@
     },
     {
       "slug": "travels-in-chennai",
-      "title": "Travels in Chennai: #1 Affordable Cab & Tour Rental Services",
+      "title": "Travels in Chennai: #1 Best Cab, Innova & Tempo Traveller (2026)",
       "area": "Chennai",
       "image": "/orig/assets/37a34fd70505.jpg"
     }
