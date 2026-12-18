@@ -14,6 +14,12 @@
   "type": "blog",
   "related": [
     {
+      "slug": "chennai-to-rameswaram-tour",
+      "title": "Chennai to Rameswaram Tour: Cabs, Route & Packages (2026)",
+      "area": "Chennai to Rameswaram",
+      "image": "/chennai-to-rameswaram-tour-banner.jpg"
+    },
+    {
       "slug": "best-travels-in-chennai",
       "title": "Best Travels in Chennai: #1 Cab, Innova & Tempo Hire (2026)",
       "area": "Best Travels in Chennai",
@@ -90,12 +96,6 @@
       "title": "Best Travel Agency in Chennai & India: Personalized Tours, Flights & Cab Packages (2026)",
       "area": "Travel Guide",
       "image": "/best-travel-agency-banner.jpg"
-    },
-    {
-      "slug": "travel-agency-in-india",
-      "title": "Travel Agency in India: #1 Trusted Tour Operator, Cab & Holiday Packages (2026)",
-      "area": "India",
-      "image": "/travel-agency-in-india-banner.jpg"
     }
   ]
 }

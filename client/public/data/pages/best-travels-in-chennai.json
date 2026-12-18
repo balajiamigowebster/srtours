@@ -27,6 +27,12 @@
   "type": "blog",
   "related": [
     {
+      "slug": "chennai-to-rameswaram-tour",
+      "title": "Chennai to Rameswaram Tour: Cabs, Route & Packages (2026)",
+      "area": "Chennai to Rameswaram",
+      "image": "/chennai-to-rameswaram-tour-banner.jpg"
+    },
+    {
       "slug": "one-day-tour-packages",
       "title": "One Day Tour Packages from Chennai: Best Day Trips (2026)",
       "area": "One Day Tour Packages",
@@ -103,12 +109,6 @@
       "title": "Travel Agency in India: #1 Trusted Tour Operator, Cab & Holiday Packages (2026)",
       "area": "India",
       "image": "/travel-agency-in-india-banner.jpg"
-    },
-    {
-      "slug": "weekend-getaway-packages",
-      "title": "Weekend Getaway Packages from Chennai: Best 1-Day & 2-Day Road Trips (2026)",
-      "area": "Weekend Trips",
-      "image": "/weekend-getaway-packages-banner.jpg"
     }
   ]
 }

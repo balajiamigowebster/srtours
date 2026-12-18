@@ -11,6 +11,7 @@ const SEO_LINKS = [
   { to: '/outstation-cab-service-chennai', label: 'Outstation Cab Service Chennai' },
   { to: '/chennai-tour-packages', label: 'Chennai Tour Packages' },
   { to: '/rameswaram-tour-packages', label: 'Rameswaram Tour Packages' },
+  { to: '/chennai-to-rameswaram-tour', label: 'Chennai to Rameswaram Tour' },
   { to: '/travels-in-chennai', label: 'Travels in Chennai' },
   { to: '/travels-near-chennai-airport', label: 'Travels near Chennai Airport' },
   { to: '/travels-in-chrompet', label: 'Travels in Chrompet' },
