@@ -3,6 +3,10 @@ import { Link } from 'react-router-dom';
 import { Html, ensureCss } from '../pages/Page.jsx';
 
 const SEO_LINKS = [
+  { to: '/tours-and-travels', label: 'Tours and Travels' },
+  { to: '/tour-packages', label: 'Tour Packages' },
+  { to: '/one-day-tour-packages', label: 'One Day Tour Packages' },
+  { to: '/best-travels-in-chennai', label: 'Best Travels in Chennai' },
   { to: '/car-rental-in-chennai', label: 'Car Rental in Chennai' },
   { to: '/outstation-cab-service-chennai', label: 'Outstation Cab Service Chennai' },
   { to: '/chennai-tour-packages', label: 'Chennai Tour Packages' },
