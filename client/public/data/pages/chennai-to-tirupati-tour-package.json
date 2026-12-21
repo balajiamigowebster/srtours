@@ -27,6 +27,30 @@
   "type": "blog",
   "related": [
     {
+      "slug": "one-day-tour-packages-from-chennai",
+      "title": "One Day Tour Packages from Chennai: Top 7 Day Trips (2026)",
+      "area": "One Day Tour Packages from Chennai",
+      "image": "/one-day-tour-packages-from-chennai-banner.jpg"
+    },
+    {
+      "slug": "mahabalipuram-tour-package-from-chennai",
+      "title": "Mahabalipuram Tour Package from Chennai: 1-Day ECR Cab (2026)",
+      "area": "Mahabalipuram Tour",
+      "image": "/mahabalipuram-tour-package-from-chennai-banner.jpg"
+    },
+    {
+      "slug": "temple-tour-packages-from-chennai",
+      "title": "Temple Tour Packages from Chennai: Tamil Nadu & South India (2026)",
+      "area": "Temple Tour Packages",
+      "image": "/temple-tour-packages-from-chennai-banner.jpg"
+    },
+    {
+      "slug": "chennai-to-kanyakumari-tour",
+      "title": "Chennai to Kanyakumari Tour: Cabs, Route & Packages (2026)",
+      "area": "Chennai to Kanyakumari",
+      "image": "/chennai-to-kanyakumari-tour-banner.jpg"
+    },
+    {
       "slug": "chennai-to-rameswaram-tour",
       "title": "Chennai to Rameswaram Tour: Cabs, Route & Packages (2026)",
       "area": "Chennai to Rameswaram",
@@ -85,30 +109,6 @@
       "title": "Outstation Cab Service Chennai: #1 Reliable Round-Trip & Drop Taxi Rentals (2026)",
       "area": "Outstation Cabs",
       "image": "/outstation-cab-service-chennai-banner.jpg"
-    },
-    {
-      "slug": "budget-travel-packages",
-      "title": "Budget Travel Packages from Chennai: Smart, Affordable Trips & Group Tours (2026)",
-      "area": "Budget Tours",
-      "image": "/budget-travel-packages-banner.jpg"
-    },
-    {
-      "slug": "travel-agency-near-me",
-      "title": "Travel Agency Near Me in Chennai: #1 Local Cabs, Flights, Hotels & Tour Packages (2026)",
-      "area": "Local Travel",
-      "image": "/travel-agency-near-me-banner.jpg"
-    },
-    {
-      "slug": "holiday-packages",
-      "title": "Holiday Packages from Chennai: Best Beach, Hill Station & Family Vacations (2026)",
-      "area": "Holiday Packages",
-      "image": "/holiday-packages-banner.jpg"
-    },
-    {
-      "slug": "best-travel-agency",
-      "title": "Best Travel Agency in Chennai & India: Personalized Tours, Flights & Cab Packages (2026)",
-      "area": "Travel Guide",
-      "image": "/best-travel-agency-banner.jpg"
     }
   ]
 }
