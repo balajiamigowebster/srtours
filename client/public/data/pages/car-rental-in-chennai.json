@@ -14,6 +14,12 @@
   "type": "blog",
   "related": [
     {
+      "slug": "chennai-to-tirupati-tour-package",
+      "title": "Chennai to Tirupati Tour Package: 1-Day Cab & Darshan (2026)",
+      "area": "Chennai to Tirupati",
+      "image": "/chennai-to-tirupati-tour-package-banner.jpg"
+    },
+    {
       "slug": "chennai-to-rameswaram-tour",
       "title": "Chennai to Rameswaram Tour: Cabs, Route & Packages (2026)",
       "area": "Chennai to Rameswaram",
@@ -90,12 +96,6 @@
       "title": "Holiday Packages from Chennai: Best Beach, Hill Station & Family Vacations (2026)",
       "area": "Holiday Packages",
       "image": "/holiday-packages-banner.jpg"
-    },
-    {
-      "slug": "best-travel-agency",
-      "title": "Best Travel Agency in Chennai & India: Personalized Tours, Flights & Cab Packages (2026)",
-      "area": "Travel Guide",
-      "image": "/best-travel-agency-banner.jpg"
     }
   ]
 }

@@ -12,6 +12,7 @@ const SEO_LINKS = [
   { to: '/chennai-tour-packages', label: 'Chennai Tour Packages' },
   { to: '/rameswaram-tour-packages', label: 'Rameswaram Tour Packages' },
   { to: '/chennai-to-rameswaram-tour', label: 'Chennai to Rameswaram Tour' },
+  { to: '/chennai-to-tirupati-tour-package', label: 'Chennai to Tirupati Tour Package' },
   { to: '/travels-in-chennai', label: 'Travels in Chennai' },
   { to: '/travels-near-chennai-airport', label: 'Travels near Chennai Airport' },
   { to: '/travels-in-chrompet', label: 'Travels in Chrompet' },
