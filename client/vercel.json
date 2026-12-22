@@ -3,6 +3,6 @@
   "trailingSlash": false,
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },
-    { "source": "/((?!assets/|images/|orig/|data/|api/|sitemap\\.xml|sitemapsr\\.xml|robots\\.txt|favicon\\.png|apple-touch-icon\\.png).*)", "destination": "/index.html" }
+    { "source": "/((?!assets/|images/|orig/|data/|api/|sitemap\\.xml|sitemapsr\\.xml|robots\\.txt|favicon\\.png|apple-touch-icon\\.png|googlee24eb08a38d0b693\\.html).*)", "destination": "/index.html" }
   ]
 }
