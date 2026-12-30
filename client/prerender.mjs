@@ -33,9 +33,16 @@ const localBusinessLd = JSON.stringify({
     postalCode: '600100',
     addressCountry: 'IN',
   },
+  serviceArea: {
+    '@type': 'GeoCircle',
+    geoMidpoint: { '@type': 'GeoCoordinates', latitude: 12.9500, longitude: 80.2050 },
+    geoRadius: '10000',
+  },
   areaServed: [
-    'Chennai', 'Madipakkam', 'Pallikaranai', 'Medavakkam', 'Chrompet',
-    'Tambaram', 'Pallavaram', 'Nanganallur', 'Perungalathur', 'Vandalur',
+    'Chennai', 'Madipakkam', 'Pallikaranai', 'Keelkattalai', 'Kovilambakkam',
+    'Velachery', 'Medavakkam', 'Perumbakkam', 'Sholinganallur', 'Thoraipakkam',
+    'Guindy', 'Adambakkam', 'Nanganallur', 'Alandur', 'Pallavaram',
+    'Chrompet', 'Chitlapakkam', 'Selaiyur', 'Tambaram', 'Irumbuliyur', 'Adyar',
   ],
 });
 
