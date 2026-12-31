@@ -1,6 +1,15 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/travels-in-keelkattalai", "destination": "/car-rental-in-keelkattalai", "permanent": true },
+    { "source": "/travels-in-kovilambakkam", "destination": "/car-rental-in-kovilambakkam", "permanent": true },
+    { "source": "/travels-in-velachery", "destination": "/car-rental-in-velachery", "permanent": true },
+    { "source": "/travels-in-perumbakkam", "destination": "/car-rental-in-perumbakkam", "permanent": true },
+    { "source": "/travels-in-sholinganallur", "destination": "/car-rental-in-sholinganallur", "permanent": true },
+    { "source": "/travels-in-thoraipakkam", "destination": "/car-rental-in-thoraipakkam", "permanent": true },
+    { "source": "/travels-in-guindy", "destination": "/car-rental-in-guindy", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api/$1" },
     { "source": "/((?!assets/|images/|orig/|data/|api/|sitemap\\.xml|sitemapsr\\.xml|robots\\.txt|favicon\\.png|apple-touch-icon\\.png|googlee24eb08a38d0b693\\.html).*)", "destination": "/index.html" }
