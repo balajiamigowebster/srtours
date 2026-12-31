@@ -20,11 +20,20 @@ const blogs = fs.existsSync(blogsFile) ? JSON.parse(fs.readFileSync(blogsFile, '
 
 const localBusinessLd = JSON.stringify({
   '@context': 'https://schema.org',
-  '@type': 'TravelAgency',
+  '@type': ['TravelAgency', 'AutoRental'],
   name: 'SR Tours and Travels',
   url: SITE_URL,
+  image: `${SITE_URL}/images/hero.jpg`,
+  logo: `${SITE_URL}/images/logo.jpeg`,
+  priceRange: '₹1200 - ₹13750',
   telephone: ['+91-9884300373', '+91-9884050506'],
   email: 'srtravelsrajesh@gmail.com',
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+    opens: '00:00',
+    closes: '23:59',
+  },
   address: {
     '@type': 'PostalAddress',
     streetAddress: 'No. 1389, Mylai Balaji Nagar, 3rd Block, 1st Main Road, Madipakkam, Pallikaranai',
@@ -33,6 +42,7 @@ const localBusinessLd = JSON.stringify({
     postalCode: '600100',
     addressCountry: 'IN',
   },
+  geo: { '@type': 'GeoCoordinates', latitude: 12.9500, longitude: 80.2050 },
   serviceArea: {
     '@type': 'GeoCircle',
     geoMidpoint: { '@type': 'GeoCoordinates', latitude: 12.9500, longitude: 80.2050 },
@@ -96,6 +106,11 @@ function renderHtml({ slug, title, description, keywords, tags, ogImage, isBlog,
   const seoHead = [
     `<meta name="keywords" content="${esc(metaKeywords)}" />`,
     `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />`,
+    `<meta name="geo.region" content="IN-TN" />`,
+    `<meta name="geo.placename" content="Chennai" />`,
+    `<meta name="geo.position" content="12.9500;80.2050" />`,
+    `<meta name="ICBM" content="12.9500, 80.2050" />`,
+    `<link rel="alternate" hreflang="en-IN" href="${esc(canonical)}" />`,
     `<link rel="canonical" href="${esc(canonical)}" />`,
     `<meta property="og:site_name" content="SR Tours and Travels" />`,
     `<meta property="og:type" content="${isBlog ? 'article' : 'website'}" />`,
