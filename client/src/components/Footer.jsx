@@ -17,6 +17,8 @@ const SEO_LINKS = [
   { to: '/car-rental-in-guindy', label: 'Travels & Car Rental in Guindy' },
   { to: '/outstation-cab-service-chennai', label: 'Outstation Cab Service Chennai' },
   { to: '/chennai-tour-packages', label: 'Chennai Tour Packages' },
+  { to: '/chennai-city-tour', label: 'Chennai City Tour' },
+  { to: '/2-days-trip-from-chennai-by-car', label: '2 Days Trip from Chennai by Car' },
   { to: '/south-india-tour-packages', label: 'South India Tour Packages' },
   { to: '/tamil-nadu-tour-packages', label: 'Tamil Nadu Tour Packages' },
   { to: '/family-tour-packages-in-india', label: 'Family Tour Packages in India' },
@@ -59,6 +61,7 @@ const SEO_LINKS = [
   { to: '/travels-in-anna-nagar', label: 'Travels in Anna Nagar' },
   { to: '/travels-in-adyar', label: 'Travels in Adyar' },
   { to: '/travels-in-adambakkam', label: 'Travels in Adambakkam' },
+  { to: '/car-travels-in-avadi', label: 'Car Travels in Avadi' },
   { to: '/best-travels-in-chennai-rental-guide', label: 'Best Travels in Chennai Guide' },
 ];
 

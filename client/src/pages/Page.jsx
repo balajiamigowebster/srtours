@@ -122,6 +122,24 @@ export default function Page({ slug: slugProp, extra }) {
           if (kw && (p.keywords || (Array.isArray(p.tags) && p.tags.length))) {
             kw.setAttribute('content', p.keywords || p.tags.join(', '));
           }
+          const canonicalUrl = slug === 'home' ? 'https://srtours.net/' : `https://srtours.net/${slug}`;
+          let canonical = document.querySelector('link[rel="canonical"]');
+          if (!canonical) {
+            canonical = document.createElement('link');
+            canonical.rel = 'canonical';
+            document.head.appendChild(canonical);
+          }
+          canonical.setAttribute('href', canonicalUrl);
+          const setMeta = (selector, value) => {
+            if (!value) return;
+            const el = document.querySelector(selector);
+            if (el) el.setAttribute('content', value);
+          };
+          setMeta('meta[property="og:title"]', p.title);
+          setMeta('meta[property="og:description"]', p.description);
+          setMeta('meta[property="og:url"]', canonicalUrl);
+          setMeta('meta[name="twitter:title"]', p.title);
+          setMeta('meta[name="twitter:description"]', p.description);
         }
       })
       .catch(() => t === token.current && setMissing(true));

@@ -22,6 +22,7 @@ const localBusinessLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': ['TravelAgency', 'AutoRental'],
   name: 'SR Tours and Travels',
+  alternateName: ['SR Tours', 'S R Tours and Travels', 'SR Tours & Travels Chennai'],
   url: SITE_URL,
   image: `${SITE_URL}/images/hero.jpg`,
   logo: `${SITE_URL}/images/logo.jpeg`,
@@ -53,7 +54,16 @@ const localBusinessLd = JSON.stringify({
     'Velachery', 'Medavakkam', 'Perumbakkam', 'Sholinganallur', 'Thoraipakkam',
     'Guindy', 'Adambakkam', 'Nanganallur', 'Alandur', 'Pallavaram',
     'Chrompet', 'Chitlapakkam', 'Selaiyur', 'Tambaram', 'Irumbuliyur', 'Adyar',
+    'Anna Nagar', 'Avadi', 'Perungalathur', 'Vandalur', 'Broadway', 'Chennai Airport',
   ],
+});
+
+const websiteLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'SR Tours and Travels',
+  alternateName: ['SR Tours', 'S R Tours and Travels'],
+  url: SITE_URL,
 });
 
 const faqLd = JSON.stringify({
@@ -89,9 +99,30 @@ const faqLd = JSON.stringify({
 
 function renderHtml({ slug, title, description, keywords, tags, ogImage, isBlog, jsonLd, bodyHtml }) {
   const canonical = slug === 'home' ? `${SITE_URL}/` : `${SITE_URL}/${slug}`;
-  const extraLd = slug === 'home' || slug === 'car-rental-in-chennai' || slug === 'chennai-tour-packages' || slug === 'rameswaram-tour-packages'
-    ? [`<script type="application/ld+json">${faqLd}</script>`]
-    : [];
+  const extraLd = [];
+  if (slug === 'home') {
+    extraLd.push(`<script type="application/ld+json">${websiteLd}</script>`);
+    extraLd.push(`<script type="application/ld+json">${faqLd}</script>`);
+  } else {
+    const breadcrumbItems = [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    ];
+    if (isBlog) {
+      breadcrumbItems.push({ '@type': 'ListItem', position: 2, name: 'Blogs', item: `${SITE_URL}/blogs` });
+      breadcrumbItems.push({ '@type': 'ListItem', position: 3, name: title, item: canonical });
+    } else {
+      breadcrumbItems.push({ '@type': 'ListItem', position: 2, name: title, item: canonical });
+    }
+    const breadcrumbLd = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: breadcrumbItems,
+    });
+    extraLd.push(`<script type="application/ld+json">${breadcrumbLd}</script>`);
+    if (slug === 'car-rental-in-chennai' || slug === 'chennai-tour-packages' || slug === 'rameswaram-tour-packages') {
+      extraLd.push(`<script type="application/ld+json">${faqLd}</script>`);
+    }
+  }
   const ldScripts = [
     `<script type="application/ld+json">${localBusinessLd}</script>`,
     ...extraLd,
@@ -157,44 +188,13 @@ for (const file of files) {
   let bodyHtml = '';
 
   if (slug === 'home') {
-    title = 'SR Tours and Travels - Car Rental in Chennai, Chennai Tour Packages & Rameswaram Tour Packages';
-    description =
-      'Book affordable car rental in Chennai, customized Chennai tour packages, and Rameswaram tour packages with SR Tours & Travels. 24/7 AC cabs, Innova Crysta, tempo travellers & airport transfers. Call +91 9884300373.';
-    const blogLinks = blogs.map((b) => `<a href="/${esc(b.slug)}">${esc(b.title)}</a>`).join(' | ');
-    bodyHtml = `<main><h1>SR Tours and Travels – Car Rental in Chennai, Chennai Tour Packages &amp; Rameswaram Tour Packages</h1><p>${esc(description)}</p><nav>${blogLinks}</nav></main>`;
-  } else if (slug === 'tariff') {
-    title = 'Car Rental in Chennai Tariff – AC Cab, Innova & Tempo Traveller Rates | SR Tours';
-    description =
-      'Transparent car rental in Chennai tariff from SR Tours & Travels. Check hourly, local & outstation rates for Swift Dzire, Etios, Innova Crysta, Hycross, Fortuner, Tempo Traveller & Mini Bus.';
-    bodyHtml = `<main><h1>Car Rental in Chennai – Tariff &amp; Rates</h1><p>${esc(description)}</p></main>`;
-  } else if (slug === 'vehicle') {
-    title = 'Car Rental in Chennai Fleet – Sedans, SUVs, Innova & Tempo Travellers | SR Tours';
-    description =
-      'Explore our AC car rental in Chennai fleet: Swift Dzire, Toyota Etios, Innova Crysta, Hycross, Tempo Travellers & Mini Buses for local, airport & outstation travel.';
-    bodyHtml = `<main><h1>Car Rental in Chennai – Our Fleet</h1><p>${esc(description)}</p></main>`;
-  } else if (slug === 'packages') {
-    title = 'Chennai Tour Packages & Rameswaram Tour Packages | SR Tours and Travels';
-    description =
-      'Book customized Chennai tour packages, Rameswaram tour packages, Tirupati darshan, Mahabalipuram, Ooty & Kodaikanal tours in AC vehicles with SR Tours & Travels.';
-    bodyHtml = `<main><h1>Chennai Tour Packages &amp; Rameswaram Tour Packages</h1><p>${esc(description)}</p></main>`;
-  } else if (slug === 'south-india-temple-tour') {
-    title = 'Rameswaram Tour Packages & South India Temple Tour from Chennai | SR Tours';
-    description =
-      'Book 2-day & 3-day Rameswaram tour packages and South India temple tours from Chennai covering Ramanathaswamy Temple, Madurai, Thiruchendur & Kanyakumari.';
-    bodyHtml = `<main><h1>Rameswaram Tour Packages &amp; South India Temple Tour</h1><p>${esc(description)}</p></main>`;
+    const blogLinks = blogs.slice(0, 24).map((b) => `<a href="/${esc(b.slug)}">${esc(b.title)}</a>`).join(' | ');
+    bodyHtml = `<main><h1>${esc(title)}</h1><p>${esc(description)}</p>${pg.html || ''}<nav aria-label="Popular Chennai Travel Guides">${blogLinks}</nav></main>`;
   } else if (slug === 'blogs') {
-    title = 'Area-Wise Travels in Chennai & Tour Blogs - SR Tours and Travels';
-    description =
-      'Explore SR Tours and Travels area-wise cab, van, and tour rental guides across Chennai including Madipakkam, Pallikaranai, Medavakkam, Chrompet, Tambaram, Pallavaram, Nanganallur, Perungalathur, and Vandalur.';
     const links = blogs
       .map((b) => `<li><a href="/${esc(b.slug)}">${esc(b.title)}</a> - ${esc(b.description || b.excerpt)}</li>`)
       .join('');
-    bodyHtml = `<main><h1>Travels in Chennai – Area-Wise Guides &amp; Blogs</h1><ul>${links}</ul></main>`;
-  } else if (slug === 'tourdaily-destinations') {
-    title = 'Destinations Gallery - SR Tours and Travels Chennai';
-    description =
-      'Explore South India temple tours, Ooty, Kodaikanal, Munnar, Yercaud, Mahabalipuram, and Pondicherry destination photos by SR Tours and Travels Chennai.';
-    bodyHtml = `<main><h1>Destinations Gallery - SR Tours and Travels</h1><p>${esc(description)}</p></main>`;
+    bodyHtml = `<main><h1>${esc(title)}</h1><p>${esc(description)}</p><ul>${links}</ul></main>`;
   } else if (isBlog) {
     // Full SEO content + tags + internal links directly in HTML for Googlebot
     const tagsHtml = Array.isArray(pg.tags) && pg.tags.length
@@ -205,9 +205,7 @@ for (const file of files) {
       : '';
     bodyHtml = `<article><h1>${esc(title)}</h1>${pg.html || ''}${tagsHtml}${relHtml}</article>`;
   } else {
-    const cleanTitle = title.replace(/\s*[-|–]\s*srtoursandtravels$/i, '').trim();
-    title = `${cleanTitle} - SR Tours and Travels Chennai`;
-    bodyHtml = `<main><h1>${esc(cleanTitle)}</h1><p>${esc(description)}</p></main>`;
+    bodyHtml = `<main><h1>${esc(title)}</h1><p>${esc(description)}</p>${pg.html || ''}</main>`;
   }
 
   const html = renderHtml({
